@@ -3,7 +3,6 @@
 
 # IDE & Editor
 *.vscode
-.vscode/
 .idea/
 
 # Certificados y llaves SSL
@@ -24,8 +23,6 @@ bin/
 obj/
 
 # Archivos de entorno y credenciales (NUNCA SUBIR A GIT)
-.env
-.env.*
 !.env.example
 *.env
 backend/.env
@@ -37,3 +34,4 @@ frontend/.env.*
 client_secret_*.json
 *.secret.json
 credentials.json
+config.bat
